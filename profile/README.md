@@ -1,13 +1,9 @@
-<!-- Prism AI Labs organization profile -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/prismai-labs/.github/main/profile/assets/prism-banner-dark.svg#gh-dark-mode-only" alt="Prism AI Labs — Research. Writing. Developer tools." width="100%">
-  <img src="https://raw.githubusercontent.com/prismai-labs/.github/main/profile/assets/prism-banner-light.svg#gh-light-mode-only" alt="Prism AI Labs — Research. Writing. Developer tools." width="100%">
+  <img src="identity/hero-dark.svg#gh-dark-mode-only" alt="Prism AI Labs — Research. Writing. Developer tools." width="100%">
+  <img src="identity/hero-light.svg#gh-light-mode-only" alt="Prism AI Labs — Research. Writing. Developer tools." width="100%">
 </p>
 
-<p align="center">
-  <strong>Research. Writing. Developer tools.</strong><br>
-  Focused software for clearer thinking and practical AI workflows.
-</p>
+**Research. Writing. Developer tools.** Focused software for clearer thinking and practical AI workflows.
 
 ## What we build
 

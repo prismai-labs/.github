@@ -9,6 +9,7 @@ The profile shown on the [Prism AI Labs organization page](https://github.com/pr
 ## Visual identity
 
 - [Brand guide](profile/BRAND.md)
+- [Current identity library](profile/identity/README.md)
 - [SVG asset library](profile/assets/README.md)
 - [Dark profile banner](profile/assets/prism-banner-dark.svg)
 - [Light profile banner](profile/assets/prism-banner-light.svg)
