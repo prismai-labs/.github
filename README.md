@@ -1,22 +1,19 @@
-# Prism AI Labs — GitHub organization files
+# Prism AI Labs organization files
 
-This repository contains the organization-wide GitHub community health files, public profile presentation, and Prism AI Labs brand assets.
+This repository maintains the shared GitHub presentation and community files for [Prism AI Labs](https://github.com/prismai-labs).
 
-## Organization profile
+## Find the right file
 
-The profile shown on the [Prism AI Labs organization page](https://github.com/prismai-labs) is maintained in [profile/README.md](profile/README.md).
+| Area | Location | Use |
+| --- | --- | --- |
+| Organization homepage | [profile/README.md](profile/README.md) | Public product and project overview |
+| Brand guide | [profile/BRAND.md](profile/BRAND.md) | Color, typography and usage guidance |
+| Artwork | [profile/assets](profile/assets/README.md) | Editable wordmarks, banners and social artwork |
+| Community | [CONTRIBUTING.md](CONTRIBUTING.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Shared contribution expectations |
+| Templates | [Issue reports](ISSUE_TEMPLATE) · [Pull requests](PULL_REQUEST_TEMPLATE.md) | Starting points for project feedback |
 
-## Visual identity
+## Make a change
 
-- [Brand guide](profile/BRAND.md)
-- [SVG asset library](profile/assets/README.md)
-- [Dark profile banner](profile/assets/prism-banner-dark.svg)
-- [Light profile banner](profile/assets/prism-banner-light.svg)
-- [Social preview composition](profile/assets/prism-social-preview.svg)
-- [Prism mark](profile/assets/prism-mark.svg)
+Update the profile for organization-wide positioning and links. Keep installation instructions and product behavior in the repository that owns them. Check the light and dark artwork variants when changing the profile.
 
-## Community health files
-
-This repository also provides the shared [Code of Conduct](CODE_OF_CONDUCT.md), [contribution guide](CONTRIBUTING.md), [security policy](SECURITY.md), and issue / pull-request templates.
-
-Product-specific instructions belong in the relevant product repository. Keep this repository focused on organization-wide information and visual identity.
+[Browse the public project portfolio](profile/README.md) · [Read the contribution guide](CONTRIBUTING.md)

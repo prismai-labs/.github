@@ -1,14 +1,14 @@
-# Prism brand assets
+# Prism AI Labs artwork
 
-These files are the editable vector sources for the Prism AI Labs organization identity.
+**Editable SVG sources for the organization profile.** Match the artwork to the background and placement.
 
-- prism-mark.svg — square symbol for avatars and compact placements.
-- prism-logo-dark.svg — wordmark for dark surfaces.
-- prism-logo-light.svg — wordmark for light surfaces.
-- prism-banner-dark.svg — 1440 × 420 dark GitHub/profile banner.
-- prism-banner-light.svg — 1440 × 420 light GitHub/profile banner.
-- prism-social-preview.svg — 1200 × 630 social-preview source artwork.
+| Placement | Source |
+| --- | --- |
+| Compact avatar | [Prism mark](prism-mark.svg) |
+| Wordmark | [Dark](prism-logo-dark.svg) · [Light](prism-logo-light.svg) |
+| Profile banner | [Dark](prism-banner-dark.svg) · [Light](prism-banner-light.svg) |
+| Social preview composition | [1200 × 630 artwork](prism-social-preview.svg) |
 
-Use the corresponding theme variant. Keep the symbol proportional, preserve clear space, and retain the text labels. Do not add unrelated creator, store, or community links to Prism assets.
+The banner sources are 1440 × 420. Keep the symbol proportional, retain text labels and leave clear space around the mark. Export the social composition to a supported image format before uploading it.
 
-See ../BRAND.md for color, typography, clear-space, accessibility, and legal guidance.
+[Brand guide](../BRAND.md) · [Organization profile](../README.md)
