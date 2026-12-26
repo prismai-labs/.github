@@ -5,46 +5,37 @@
 
 # Prism AI Labs
 
-We build research, writing and developer tools with clear workflows and explicit product boundaries.
+We build software for research, writing and developer workflows. Our flagship, **Prism AI**, pairs a Windows research workspace with LaTeX writing tools.
 
-[Prism AI](#prism-ai) · [Developer tools](#developer-tools) · [Documentation](https://github.com/prismai-labs/prism-docs) · [Contribute](#contribute)
+[Prism AI](#prism-ai) · [Developer tools](#developer-tools) · [Documentation](#documentation-and-demos) · [Contribute](#contribute)
 
 ## Prism AI
 
-**[Prism AI for Windows](https://github.com/prismai-labs/Prism-Ai)** brings research and writing into two companion applications. Prism Chat organizes projects, conversations and Markdown notes. Prism Studio supports LaTeX papers, presentations and PDF compilation.
+[**Prism AI for Windows**](https://github.com/prismai-labs/Prism-Ai) supports two connected stages of work.
 
-[Get Windows releases](https://github.com/prismai-labs/Prism-Ai/releases) · [Explore the browser demo](https://prismai-labs.github.io/Prism-Ai/browser-demo.html) · [Read the handbook](https://github.com/prismai-labs/Prism-Ai/tree/Main/docs)
+| Prism Chat | Prism Studio |
+| --- | --- |
+| Organize projects, conversations, source material and Markdown notes. | Draft LaTeX papers and presentations, manage BibTeX references and compile PDFs. |
 
-The browser demo uses sample content by default. The desktop applications have separate AI settings.
+[Get the Windows release](https://github.com/prismai-labs/Prism-Ai/releases/latest) · [Try the browser demo](https://prismai-labs.github.io/Prism-Ai/browser-demo.html) · [Read the first-session guide](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/first-session.md)
+
+The browser demo starts with sample content. The desktop apps have separate AI settings.
 
 ## Developer tools
 
-| Project | Purpose |
-| --- | --- |
-| [Prism Zero](https://github.com/prismai-labs/prism-zero) | Experimental Python tooling for generating and checking candidate outputs. |
-| [Prism Git Panic](https://github.com/prismai-labs/prism-git-panic) | Rust CLI for inspecting local Git reflog entries and previewing recovery. |
-| [Prism SDK](https://github.com/prismai-labs/prism-sdk) | Early-stage TypeScript endpoint helpers. |
+| Project | Purpose | Start |
+| --- | --- | --- |
+| [Prism Zero](https://github.com/prismai-labs/prism-zero) | Python toolkit for generating and checking candidate outputs | [Quick start](https://github.com/prismai-labs/prism-zero#quick-start) |
+| [Prism Git Panic](https://github.com/prismai-labs/prism-git-panic) | Rust CLI for inspecting local reflogs and previewing recovery | [User guide](https://github.com/prismai-labs/prism-git-panic/blob/main/docs/guide.md) |
+| [Prism SDK](https://github.com/prismai-labs/prism-sdk) | TypeScript endpoint URL helper | [Usage example](https://github.com/prismai-labs/prism-sdk#usage-example) |
 
 ## Documentation and demos
 
-| Project | Purpose |
-| --- | --- |
-| [Prism Docs](https://github.com/prismai-labs/prism-docs) | Cross-project documentation index. |
-| [Prism Web Workspace](https://github.com/prismai-labs/pr) | Separate browser demo built with React and Vite. |
+- [Prism Docs](https://github.com/prismai-labs/prism-docs) indexes maintained project guides.
+- [Prism Web Workspace](https://github.com/prismai-labs/pr) is a separate React and Vite browser demo. [Open the demo](https://prismai-labs.github.io/pr/).
 
 ## Contribute
 
-Start with the relevant repository's README and contribution guide. For product feedback, use [Prism AI issues](https://github.com/prismai-labs/Prism-Ai/issues) or [Discussions](https://github.com/prismai-labs/Prism-Ai/discussions). Read the [shared contribution guide](https://github.com/prismai-labs/.github/blob/main/CONTRIBUTING.md).
+Choose the repository that owns the behavior you want to improve. Read the [shared contribution guide](https://github.com/prismai-labs/.github/blob/main/CONTRIBUTING.md) and the project README first. For product feedback, visit [Prism AI issues](https://github.com/prismai-labs/Prism-Ai/issues) or [Discussions](https://github.com/prismai-labs/Prism-Ai/discussions).
 
-## How we work
-
-- Describe shipped features and previews separately.
-- Explain where data goes when a local or cloud provider is selected.
-- Link to maintained guides from the project that owns the behavior.
-- Invite focused reports and contributions with reproducible steps.
-
-## Choose a starting point
-
-- [Install Prism AI for Windows](https://github.com/prismai-labs/Prism-Ai/releases/latest) and follow the [first-session guide](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/first-session.md).
-- [Explore the browser demo](https://prismai-labs.github.io/Prism-Ai/browser-demo.html) with sample content.
-- [Browse the documentation index](https://github.com/prismai-labs/prism-docs) to find project-specific guides.
+We label previews and experiments, link to maintained guides and describe where a workflow depends on a configured external provider.
